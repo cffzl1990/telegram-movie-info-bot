@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+movies.json
+missing.json
+invites.json
+*.log
+__pycache__/
+*.py[cod]
+.venv/
